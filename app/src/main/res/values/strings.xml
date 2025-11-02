@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">OnTapDe3</string>
+    <string-array name="spinner_items">
+        <item>Thấp</item>
+        <item>Bình thường</item>
+        <item>Cao</item>
+        <item>Rất cao</item>
+    </string-array>
+</resources>
